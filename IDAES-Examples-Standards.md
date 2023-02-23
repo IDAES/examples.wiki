@@ -26,3 +26,9 @@ If an example starts failing tests there are three options:
 ## End-of-life
 
 As described in the *Maintenance* section above, examples will move to an archive area (different repository) when they are not working and there is no maintainer (or possibly other reasons). They may stay in this area for a long time, but there is no guarantee of preservation. It is expected that periodically the archive will be cleaned up and outdated material removed. Anyone interested in long-term preservation of an example should handle this themselves.
+
+# Example Contents and Location
+
+This section provides an overview of the expected contents and placement of examples in the [examples repository](https://github.com/IDAES/examples).
+For details, see [README-developer.md](https://github.com/IDAES/examples/blob/main/README-developer.md) in that repository.
+
