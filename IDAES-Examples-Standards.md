@@ -72,7 +72,8 @@ Remaining cells: Code and descriptive markdown.
 
 ## Reviewing notebooks
 
-Just like code in *idaes-pse*, the examples need to pass tests and get approved by reviewers before they can be merged. The developer README has instructions on how to run tests on your machine. Tests will also be run in Github CI on every commit to a PR. Once a notebook passes tests, it still needs to pass review criteria:
+Just like code in *idaes-pse*, the examples need to pass tests and get approved by reviewers before they can be merged.
+The [developer README](https://github.com/IDAES/examples/blob/main/README-developer.md) has instructions on how to run tests on your machine. Tests will also be run in Github CI on every commit to a PR. Once a notebook passes tests, it still needs to pass review criteria:
 * Does it have the required content (see previous section)?
 * Is the spelling, grammar, etc. correct and are the descriptions clear?
 * If it is in the documentation section, does it look "good" once rendered? e.g., are the formulas and diagrams showing up? To check this, you can click on the link next to the ReadTheDocs task in the tests run in the PR -- this will take you to a preview of the documentation.
