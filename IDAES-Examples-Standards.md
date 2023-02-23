@@ -32,3 +32,24 @@ As described in the *Maintenance* section above, examples will move to an archiv
 This section provides an overview of the expected contents and placement of examples in the [examples repository](https://github.com/IDAES/examples).
 For details on how to create and test your example, see [README-developer.md](https://github.com/IDAES/examples/blob/main/README-developer.md) in that repository.
 
+## Where to put a new notebook
+
+Use the following to decide where to put any new Jupyter notebook:
+
+1. Will it be included in the online docs?  
+**Yes**: Put under `notebooks/docs`  
+**No**: Go to 2
+2. Will it be actively maintained to handle any changes in IDAES core?  
+**Yes**: Put under `notebooks/active`  
+**No**: Do not put it in this repo. Put it in the archive area of the `publications` repo.
+
+All these directories have their own subdirectories for grouping similar notebooks.
+Place the new notebook in an appropriate subdirectory.
+
+### Supporting data and code
+
+Data files and images should go in the same directory as the notebook.  
+
+Python modules should go under an appropriate subpackage under `mod`.
+
+
