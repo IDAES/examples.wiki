@@ -46,10 +46,12 @@ Use the following to decide where to put any new Jupyter notebook:
 All these directories have their own subdirectories for grouping similar notebooks.
 Place the new notebook in an appropriate subdirectory.
 
-### Supporting data and code
+### Where to put supporting data and code
 
 Data files and images should go in the same directory as the notebook.  
 
-Python modules should go under an appropriate subpackage under `mod`.
+Python modules should go under an appropriate subpackage under `idaes_examples/mod`, e.g., `idaes_examples/mod/methanol/methanol_ideal_vapor.py`.
+Note that `mod` is a Python package (unlike `notebooks`), and new directories should have the usual `__init__.py` file.
+
 
 
