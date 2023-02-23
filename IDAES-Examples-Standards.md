@@ -53,5 +53,28 @@ Data files and images should go in the same directory as the notebook.
 Python modules should go under an appropriate subpackage under `idaes_examples/mod`, e.g., `idaes_examples/mod/methanol/methanol_ideal_vapor.py`.
 Note that `mod` is a Python package (unlike `notebooks`), and new directories should have the usual `__init__.py` file.
 
+## Contents of a notebook
 
+Every notebook has this general structure:
 
+1st cell: Copyright header. See [copyright headers section](https://github.com/IDAES/examples/blob/main/README-developer.md#copyright-headers) in the developer README for details.
+
+2nd cell: Markdown cell with:
+  * '# Title of notebook'
+  * 'Author(s): {name}, [{name}, ...]'
+  * Description of notebook purpose and content 
+
+Remaining cells: Code and descriptive markdown. 
+  * For the markdown cells, please use markdown headings and subheadings (i.e. using '##', '###', etc.), as these will be transformed into a navigation sidebar in the documentation. Skipping over a level of headings (e.g. from '#' to '###') will cause a warning when building the documentation, so please don't do that just to create bold text (use Markdown's '**' or in a pinch HTML tags instead).
+  * For code cells, use cell tags to indicate testing, tutorial exercises and solutions, and for skipping cells during automated builds. See the [Jupyter Notebook cell tags](https://github.com/IDAES/examples/blob/main/README-developer.md#jupyter-notebook-cell-tags) section of the developer README for more information.
+  * For most code cells, you should provide documentation in markdown before the cell of what it is doing, but also feel free to include inline comments to make reading the code easier.
+  * You don't need to put all the Python code in the notebook. Boilerplate and/or supporting code should be packaged into a Python module, put in the *idaes_examples/mod* package and imported, e.g.: `from idaes_examples.mod.my_subpackage import my_module`
+
+## Reviewing notebooks
+
+Just like code in *idaes-pse*, the examples need to pass tests and get approved by reviewers before they can be merged. The developer README has instructions on how to run tests on your machine. Tests will also be run in Github CI on every commit to a PR. Once a notebook passes tests, it still needs to pass review criteria:
+* Does it have the required content (see previous section)?
+* Is the spelling, grammar, etc. correct and are the descriptions clear?
+* If it is in the documentation section, does it look "good" once rendered? e.g., are the formulas and diagrams showing up? To check this, you can click on the link next to the ReadTheDocs task in the tests run in the PR -- this will take you to a preview of the documentation.
+
+With approving reviews, the notebook can be merged into the repository!
