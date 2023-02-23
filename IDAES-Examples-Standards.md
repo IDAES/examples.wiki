@@ -25,4 +25,4 @@ If an example starts failing tests there are three options:
 
 ## End-of-life
 
-As described in the *Maintenance* section above, examples will move to an archive area (different repository) when they are not working and there is no maintainer. They may stay in this area for a long time, but there is no guarantee of preservation. It is expected that periodically the archive will be cleaned up and outdated material removed. Anyone interested in long-term preservation of an example should handle this themselves.
+As described in the *Maintenance* section above, examples will move to an archive area (different repository) when they are not working and there is no maintainer (or possibly other reasons). They may stay in this area for a long time, but there is no guarantee of preservation. It is expected that periodically the archive will be cleaned up and outdated material removed. Anyone interested in long-term preservation of an example should handle this themselves.
