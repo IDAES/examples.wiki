@@ -30,5 +30,5 @@ As described in the *Maintenance* section above, examples will move to an archiv
 # Content standards
 
 This section provides an overview of the expected contents and placement of examples in the [examples repository](https://github.com/IDAES/examples).
-For details, see [README-developer.md](https://github.com/IDAES/examples/blob/main/README-developer.md) in that repository.
+For details on how to create and test your example, see [README-developer.md](https://github.com/IDAES/examples/blob/main/README-developer.md) in that repository.
 
